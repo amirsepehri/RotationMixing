@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the paper when using this formalization."
+title: "RotationMixing: Lean formalization companion to arXiv:2609.13424v2"
+type: software
+authors:
+  - family-names: Sepehri
+    given-names: Amir
+version: 0.1.0
+license: MIT
+preferred-citation:
+  type: article
+  title: "Wasserstein mixing of a systematic-scan random rotation sampler"
+  authors:
+    - family-names: Sepehri
+      given-names: Amir
+  year: 2026
+  url: "https://arxiv.org/abs/2609.13424v2"

@@ -1,0 +1,119 @@
+{
+  "arxiv": "2609.13424v2",
+  "url": "https://arxiv.org/src/2609.13424v2",
+  "source_member": "jor_mixing_alea_accessible.tex",
+  "source_sha256": "07d568ddcfd45e62a9bfae2db4f078ba85059462607a1d8cba510592204b3348",
+  "statement_count": 20,
+  "statements": {
+    "thm:upper": {
+      "kind": "theorem",
+      "tex": "[Wasserstein upper bound]\\label{thm:upper}\nLet $n\\geq3$ and $m\\geq1$. For every deterministic choice in \\eqref{eq:process},\n\\begin{equation}\\label{eq:upper}\n W_{2,\\rho}(\\nu_{n,m}^{A,x},H_n)\n \\leq \\min\\{\\sqrt2,\\,b_n r_n^m\\}\n \\leq \\min\\{\\sqrt2,\\,\\pi e^{-m/n}\\}.\n\\end{equation}\nConsequently, $m\\geq\\lceil n\\log(\\pi/\\eps)\\rceil$ is sufficient for accuracy $0<\\eps<\\sqrt2$. In the unnormalized Frobenius metric,\n\\begin{equation}\\label{eq:unnormalized}\n W_{2,\\normF{\\cdot}}(\\nu_{n,m}^{A,x},H_n)\n \\leq\\pi\\sqrt{2\\lfloor n/2\\rfloor}\\,r_n^m\n \\leq\\pi\\sqrt n\\,e^{-m/n}.\n\\end{equation}\nFor $n=2$, the output is exactly Haar after one or more sweeps."
+    },
+    "thm:lower": {
+      "kind": "theorem",
+      "tex": "[Explicit lower bound]\\label{thm:lower}\nLet $n\\geq3$, $m\\geq1$, $k=\\lfloor n/2\\rfloor$, and define\n\\begin{align}\n B_n&=\\min\\left\\{1,\\,\n 2^{\\,n-k}\\left(\\frac7{16}\\right)^{k(2n-k-1)/4}\\right\\},\\label{eq:Bn}\\\\\n L_{n,m}&=(n!)^m(40m)^{m(n-1)},\\qquad\n \\eta_{n,m}=\\min\\{1,L_{n,m}B_n\\}.\\label{eq:eta}\n\\end{align}\nThen, for every deterministic choice in \\eqref{eq:process} and $p\\geq1$,\n\\begin{equation}\\label{eq:lower}\n W_{p,\\rho}(\\nu_{n,m}^{A,x},H_n)\n \\geq\\frac14(1-\\eta_{n,m})^{1/p}.\n\\end{equation}\nThe constants are not optimized."
+    },
+    "thm:stronglower": {
+      "kind": "theorem",
+      "tex": "[Sublinear-depth obstruction]\\label{thm:stronglower}\nSuppose $m=m_n\\geq1$ and $m_n=o(n/\\log n)$. Uniformly over the deterministic choices in \\eqref{eq:process},\n\\begin{equation}\\label{eq:stronglower}\n W_{1,\\rho}(\\nu_{n,m_n}^{A,x},H_n)\\longrightarrow\\sqrt2,\n \\qquad\n W_{2,\\rho}(\\nu_{n,m_n}^{A,x},H_n)\\longrightarrow\\sqrt2.\n\\end{equation}\nIn particular, a number of sweeps of order $\\log n$ does not produce full-matrix Haar approximation in either of these metrics."
+    },
+    "thm:TV": {
+      "kind": "theorem",
+      "tex": "[Singularity]\\label{thm:TV}\nFor $n\\geq2$, if $m<n/2$, the law of \\eqref{eq:process} is supported on a Haar-null compact subset of $\\OO(n)$. Therefore\n\\begin{equation}\\label{eq:TV}\n \\|\\nu_{n,m}^{A,x}-H_n\\|_{\\TV}=1.\n\\end{equation}\nThis includes $m=0$ with deterministic initial condition."
+    },
+    "cor:mixing": {
+      "kind": "corollary",
+      "tex": "[A logarithmic gap at fixed normalized accuracy]\\label{cor:mixing}\nFor every $0<\\eps<\\sqrt2$, there are $c_\\eps>0$ and $n_\\eps<\\infty$ such that for all $n\\geq n_\\eps$ and every fixed deterministic insertion sequence,\n\\begin{equation}\\label{eq:mixinggap}\n c_\\eps\\frac n{\\log n}\n \\leq t_n^A(\\eps)\n \\leq\\left\\lceil n\\log\\frac\\pi\\eps\\right\\rceil.\n\\end{equation}\nThe lower bound is also valid when, for each proposed total number of sweeps, the location of the single Fourier transform is chosen to minimize the distance. The upper bound holds at every location."
+    },
+    "cor:absolutemixing": {
+      "kind": "corollary",
+      "tex": "[A logarithmic gap at fixed absolute accuracy]\\label{cor:absolutemixing}\nThere is a universal constant $c_*>0$, for example $c_*=1/100$, with the following property. For every fixed $\\eps>0$ there exists $n_\\eps<\\infty$ such that for all $n\\geq n_\\eps$ and all fixed deterministic insertion sequences,\n\\begin{equation}\\label{eq:absolutemixinggap}\n c_*n\\leq t_{n,\\mathrm F}^{A}(\\eps)\n \\leq\\left\\lceil n\\log\\frac{\\pi\\sqrt n}{\\eps}\\right\\rceil.\n\\end{equation}\nMore precisely, the proof shows $W_{1,\\dF}(\\nu_{n,m}^{A,x},H_n)>\\eps$ for every $1\\leq m\\leq c_*n$ and every $x$ when $n$ is sufficiently large. The lower bound is uniform over insertions selected in advance for each proposed total sweep count, including optimization of the single Fourier factor's location. The upper bound holds at every location."
+    },
+    "lem:frame": {
+      "kind": "lemma",
+      "tex": "[Orthogonal frame]\\label{lem:frame}\nFor every angle vector,\n\\begin{equation}\\label{eq:derivative}\n Q(\\theta)^{-1}\\frac{\\partial Q}{\\partial\\theta_\\ell}(\\theta)=B_\\ell,\n \\qquad \\ip{B_\\ell}{B_j}=\\mathbf1_{\\{\\ell=j\\}}.\n\\end{equation}\nConsequently, for every $v\\in\\R^{n-1}$,\n\\begin{equation}\\label{eq:flatdifferential}\n \\normF{\\dd Q_\\theta(v)}^2=2\\|v\\|_2^2.\n\\end{equation}"
+    },
+    "lem:cov": {
+      "kind": "lemma",
+      "tex": "[Diagonal covariance of the frame coefficients]\\label{lem:cov}\nFor independent uniform angles and every $\\ell$,\n\\begin{equation}\\label{eq:cov}\n \\E[(u_\\ell)_a(u_\\ell)_b]=0\\quad(a\\ne b),\\qquad\n \\sum_{a=1}^{\\ell}\\E[(u_\\ell)_a^2]=1.\n\\end{equation}"
+    },
+    "lem:isotropy": {
+      "kind": "lemma",
+      "tex": "[Isotropic projection, including fixed permutation parity]\\label{lem:isotropy}\nLet $A\\in\\so(n)$. Let $P$ be uniform either over all permutation matrices or over the permutation matrices with a prescribed determinant $\\tau\\in\\{-1,+1\\}$. Independently let the angles be uniform. Then\n\\begin{equation}\\label{eq:isotropy}\n \\E\\sum_{\\ell=1}^{n-1}\\ip{PAP^{-1}}{B_\\ell}^{\\!2}\n =\\frac2n\\norms A^2.\n\\end{equation}"
+    },
+    "lem:triangular": {
+      "kind": "lemma",
+      "tex": "[Triangular torus shifts]\\label{lem:triangular}\nSuppose $a_\\ell:\\T^{\\ell-1}\\to\\R$ is a smooth periodic function for $1\\leq\\ell\\leq s$, with $a_1$ constant. For every real $h$, the map\n\\begin{equation}\\label{eq:torusshift}\n \\theta'_\\ell=\\theta_\\ell-h a_\\ell(\\theta_1,\\ldots,\\theta_{\\ell-1})\n \\pmod{2\\pi}\n\\end{equation}\nis a smooth measure-preserving bijection of $\\T^s$. In particular, independent uniform input angles give independent uniform output angles."
+    },
+    "lem:local": {
+      "kind": "lemma",
+      "tex": "[Infinitesimal contraction]\\label{lem:local}\nFor $n\\geq3$ and either parity $\\tau$, the following estimate holds uniformly over equal-determinant $X,Y$ with $h=D(X,Y)$ sufficiently small:\n\\begin{equation}\\label{eq:local}\n W_{2,D}(K_\\tau(X,\\cdot),K_\\tau(Y,\\cdot))^2\n \\leq r_n^2h^2+C_n h^3,\n\\end{equation}\nwhere $C_n<\\infty$ may depend on $n$ but not on $X,Y$."
+    },
+    "lem:global": {
+      "kind": "lemma",
+      "tex": "[Componentwise contraction via Oliveira's theorem]\n\\label{lem:global}\nLet $n\\geq3$ and $\\sigma,\\tau\\in\\{-1,+1\\}$. For any probability\nmeasures $\\alpha,\\beta$ supported on $\\OO(n)_\\sigma$,\n\\begin{equation}\\label{eq:global}\n W_{2,D}(\\alpha K_\\tau,\\beta K_\\tau)\n \\leq r_n W_{2,D}(\\alpha,\\beta),\n \\qquad r_n=\\sqrt{1-\\frac2n}.\n\\end{equation}\nThe distance on the left is computed within $\\OO(n)_{\\tau\\sigma}$,\nand the distance on the right within $\\OO(n)_\\sigma$."
+    },
+    "lem:components": {
+      "kind": "lemma",
+      "tex": "[Full-kernel component-matched contraction]\\label{lem:components}\nLet $K=\\tfrac12(K_++K_-)$ be the unconditioned sweep kernel. For all $\\alpha,\\beta$ with equal component masses,\n\\begin{equation}\\label{eq:componentcontraction}\n \\Wc(\\alpha K,\\beta K)\\leq r_n\\Wc(\\alpha,\\beta).\n\\end{equation}\nLeft multiplication by any fixed orthogonal matrix preserves $\\Wc$."
+    },
+    "lem:cover": {
+      "kind": "lemma",
+      "tex": "[Covering a sweep product]\\label{lem:cover}\nFor $m\\geq1$ and $\\delta>0$, let\n\\[\n q(m,\\delta)=\\left\\lceil\\frac{\\pi\\sqrt2\\,m}{\\delta}\\right\\rceil.\n\\]\nThen\n\\begin{equation}\\label{eq:covergeneral}\n N_\\rho(S_{n,m}^{A,x},\\delta)\n \\leq(n!)^m q(m,\\delta)^{m(n-1)}.\n\\end{equation}\nIn particular,\n\\begin{equation}\\label{eq:coverquarter}\n N_\\rho(S_{n,m}^{A,x},1/4)\\leq(n!)^m(40m)^{m(n-1)}.\n\\end{equation}"
+    },
+    "lem:cap": {
+      "kind": "lemma",
+      "tex": "[Spherical cap]\\label{lem:cap}\nLet $Z$ be uniform on the unit sphere of $\\R^d$, with $d\\geq2$, and let $v\\in\\R^d$ satisfy $\\|v\\|\\leq1$. For $0<a<1$,\n\\begin{equation}\\label{eq:cap}\n \\PP\\{\\langle Z,v\\rangle\\geq a\\}\n \\leq\\frac12(1-a^2)^{(d-1)/2}.\n\\end{equation}"
+    },
+    "lem:haarball": {
+      "kind": "lemma",
+      "tex": "[Haar small-ball bound; variant of Oliveira's Claim~1]\\label{lem:haarball}\nLet $0<R<\\sqrt2$, put $t=1-R^2/2$, and choose $0<a<t$. Define\n\\begin{equation}\\label{eq:haarparameters}\n s=\\frac{t-a}{1-a},\\qquad k=\\lfloor sn\\rfloor,\n \\qquad\n B_n(R,a)=\\min\\left\\{1,\\,\n 2^{n-k}(1-a^2)^{k(2n-k-1)/4}\\right\\}.\n\\end{equation}\nFor any $V\\in\\OO(n)$,\n\\begin{equation}\\label{eq:haarball}\n H_n\\{U:\\rho(U,V)\\leq R\\}\\leq B_n(R,a).\n\\end{equation}\nThe same bound holds for either conditional Haar law $H_{n,\\sigma}$ and any center $V\\in\\OO(n)$. For fixed $R,a$,\n\\begin{equation}\\label{eq:ballasymptotic}\n \\log B_n(R,a)\\leq-c(R,a)n^2+O_{R,a}(n),\\qquad\n c(R,a)=-\\frac{s(2-s)}4\\log(1-a^2)>0,\n\\end{equation}\nfor all sufficiently large $n$."
+    },
+    "lem:separation": {
+      "kind": "lemma",
+      "tex": "[Support-neighborhood separation]\\label{lem:separation}\nLet $(M,d)$ be a compact metric space, $H$ a probability measure, and $\\nu$ supported on a compact set $S$. Suppose that $S$ has a $\\delta$-net of cardinality at most $L$, and that every ball of radius $R>\\delta$ centered at a net point has $H$ mass at most $B$. Then for $p\\geq1$,\n\\begin{equation}\\label{eq:separation}\n W_{p,d}(\\nu,H)\n \\geq(R-\\delta)\\bigl(1-\\min\\{1,LB\\}\\bigr)^{1/p}.\n\\end{equation}"
+    },
+    "lem:nullimage": {
+      "kind": "lemma",
+      "tex": "[Smooth images of lower-dimensional parameter spaces]\\label{lem:nullimage}\nLet $M$ be a compact smooth $N$-dimensional Riemannian manifold and let $f:\\T^d\\to M$ be smooth, with $d<N$. Then $f(\\T^d)$ has Riemannian volume zero."
+    },
+    "prop:SO": {
+      "kind": "proposition",
+      "tex": "\\label{prop:SO}\nThe upper bound of Theorem~\\ref{thm:upper}, the explicit lower bound of Theorem~\\ref{thm:lower}, the limits of Theorem~\\ref{thm:stronglower}, and the singularity assertion of Theorem~\\ref{thm:TV} remain valid for $C(X_m)$ with target $H_{n,+}$."
+    },
+    "prop:tree": {
+      "kind": "proposition",
+      "tex": "\\label{prop:tree}\nAll four main theorems remain valid for \\eqref{eq:tree} followed on the right by an independent uniform permutation. The tree may be chosen deterministically and may differ from one sweep to the next. The determinant-corrected statements also remain valid."
+    }
+  },
+  "baseline_comparison": {
+    "description": "Local September 7 manuscript previously used for the formalization",
+    "source_sha256": "e065120540506c09f4cffa6ffaae2a5500555e5970ef7ebeeb38a9c00ef77554",
+    "unchanged_ignoring_whitespace": [
+      "cor:absolutemixing",
+      "cor:mixing",
+      "lem:cap",
+      "lem:components",
+      "lem:cov",
+      "lem:cover",
+      "lem:frame",
+      "lem:isotropy",
+      "lem:local",
+      "lem:nullimage",
+      "lem:separation",
+      "lem:triangular",
+      "prop:SO",
+      "prop:tree",
+      "thm:TV",
+      "thm:lower",
+      "thm:stronglower",
+      "thm:upper"
+    ],
+    "changed": [
+      "lem:global",
+      "lem:haarball"
+    ],
+    "added": [],
+    "removed": []
+  }
+}

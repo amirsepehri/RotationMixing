@@ -1,0 +1,9 @@
+{
+  "owner": "amirsepehri",
+  "name": "RotationMixing",
+  "description": "Lean 4 formalization companion to Wasserstein mixing of a systematic-scan random rotation sampler (arXiv:2609.13424v2).",
+  "homepage": "https://arxiv.org/abs/2609.13424v2",
+  "visibility": "public",
+  "topics": ["autoverified-papers", "lean4", "mathlib", "formal-verification", "probability", "mixing-times"],
+  "note": "Publication intent only; this file does not configure GitHub automatically."
+}

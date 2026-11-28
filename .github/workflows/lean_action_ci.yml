@@ -1,0 +1,24 @@
+name: Verify RotationMixing
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v5
+      - uses: leanprover/lean-action@v1
+      - name: Check publication metadata and imports
+        run: python3 scripts/check_publication.py
+      - name: Audit theorem axioms
+        run: |
+          lake env lean scripts/CheckAxioms.lean > axioms.log
+          cat axioms.log
+          python3 scripts/check_publication.py --axioms-log axioms.log
