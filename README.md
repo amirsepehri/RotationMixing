@@ -11,6 +11,8 @@ label-by-label crosswalk is in
 The version-specific comparison, scope, and proof translations are documented
 in [`ARXIV_V2_AUDIT.md`](ARXIV_V2_AUDIT.md). This repository contains only this
 paper's formalization; it does not depend on another paper's project.
+The local build and fresh-checkout verification record is in
+[`audit/VERIFICATION.md`](audit/VERIFICATION.md).
 
 The project depends only on mathlib. Its notation uses `d` for the number of
 angles in a sweep, so the manuscript's matrix dimension `n` is `d + 1`.
