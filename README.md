@@ -1,6 +1,6 @@
 # RotationMixing
 
-Lean 4 companion to Amir Sepehri's
+Lean 4 companion to 
 [*Wasserstein mixing of a systematic-scan random rotation sampler*,
 arXiv:2609.13424v2](https://arxiv.org/abs/2609.13424v2).
 The public entry point is
